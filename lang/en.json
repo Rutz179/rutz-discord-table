@@ -1267,7 +1267,8 @@
         "SeatsHint": "Left empty, the players' <b>assigned characters</b> take the seats in user-list order.",
         "Layout": "Layout",
         "LockLayout": "Lock layout",
-        "EditLayout": "Edit layout (drag · wheel to resize)",
+        "EditLayout": "Edit layout",
+        "EditLayoutTip": "Drag to move · mouse wheel to resize",
         "Reset": "Default positions",
         "AllAuto": "All seats automatic"
       },
@@ -1279,7 +1280,14 @@
       "Away": "Away",
       "AwayTip": "Click: away (speaking or a key press clears it)",
       "FocusTip": "Click: go to this character (GM Ctrl+click: everyone's view)",
-      "NoToken": "{name}: no token you can see on this scene."
+      "NoToken": "{name}: no token you can see on this scene.",
+      "Days": {
+        "Min": "{n} min",
+        "Hour": "{h} h",
+        "HourMin": "{h} h {m} min",
+        "Day": "{d} d",
+        "DayHour": "{d} d {h} h"
+      }
     },
     "Faces": {
       "NoPicker": "You can't open the file picker. Paste the image path instead.",

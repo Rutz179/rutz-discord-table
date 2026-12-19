@@ -43,14 +43,15 @@ export const TABS = [
       { title: "SettingsWindow.Sections.Display", keys: ["turnTracker", "turnMarker", "turnTrackerWidth", "turnTrackerAspect", "turnTrackerTop"] },
       { title: "SettingsWindow.Sections.Combatants", keys: ["turnTrackerGroup", "turnTrackerDefeated", "turnSkipDead"] },
       { title: "SettingsWindow.Sections.Xp", keys: ["xpTracker"] }
-    ]
+    ],
+    menus: [{ key: "xpExceptionsMenu", label: "SettingsWindow.Menus.XpExceptions", icon: "fa-solid fa-list-check" }]
   },
   {
     id: "chat", label: "SettingsWindow.Tabs.Chat", icon: "fa-solid fa-comments",
     sections: [
       { title: "SettingsWindow.Sections.ClockDice", keys: ["chatDock", "clockCalendar", "clock12h"] },
       { title: "SettingsWindow.Sections.FontSize", keys: ["chatBodyFont", "chatFontSize", "chatSidebarWidth", "chatHideEditorMenu", "chatFaceZoom"] },
-      { title: "SettingsWindow.Sections.Messages", keys: ["chatGrouping", "chatGroupWindow", "chatEdit", "whisperPolicy", "notesJournal", ...(TABLE_EDITION ? ["windowMinButton"] : [])] },
+      { title: "SettingsWindow.Sections.Messages", keys: ["chatGrouping", "chatGroupWindow", "chatFold", "chatEdit", "whisperPolicy", "notesJournal", ...(TABLE_EDITION ? ["windowMinButton"] : [])] },
       { title: "SettingsWindow.Sections.LongSessions", keys: ["chatTrim", "chatTrimKeep", "chatJumpButton"] },
       { title: "SettingsWindow.Sections.Typing", keys: ["typingIndicator", "typingShowKeeper", "typingReserveHeight", "typingSelector"] }
     ],
