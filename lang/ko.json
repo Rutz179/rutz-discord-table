@@ -539,9 +539,9 @@
       }
     },
     "Lore": {
-      "BadName": "올바른 지식 이름을 입력하세요.",
-      "NoCheck": "이 캐릭터의 지식 판정을 찾지 못했습니다. 시트의 지식 항목을 확인하세요.",
-      "RollFailed": "지식 굴림에 실패했습니다. 시트에서 다시 확인하세요."
+      "BadName": "올바른 로어 이름을 입력하세요.",
+      "NoCheck": "이 캐릭터의 로어 판정을 찾지 못했습니다. 시트의 로어 항목을 확인하세요.",
+      "RollFailed": "로어 굴림에 실패했습니다. 시트에서 다시 확인하세요."
     },
     "Bulk": {
       "Heal": "회복",
@@ -649,13 +649,13 @@
       "MapChip": "{n}회 {value}",
       "Normal": "보통",
       "RollTip": "{skill} 판정 굴림",
-      "LoreLabel": "캐릭터의 지식",
+      "LoreLabel": "캐릭터의 로어",
       "Roll": "굴리기",
       "Title": "기술",
       "HideUntrained": "미훈련 행동 숨기기",
       "FollowOn": "켜짐 — 눌러서 끄기",
       "FollowOff": "탐험 활동: 눌러서 효과 켜기",
-      "Lore": "지식 기술",
+      "Lore": "로어 기술",
       "NoFollowEffect": "'전문가 따르기' 효과를 찾지 못했습니다."
     },
     "Time": {
@@ -806,27 +806,27 @@
     },
     "Spell": {
       "Cantrip": "캔트립",
-      "NoFocus": "포커스 점수가 없습니다",
+      "NoFocus": "포커스 포인트가 없습니다",
       "Innate": "선천",
       "InnateUses": "선천 ({left}/{max})",
       "NoUsesToday": "오늘 쓸 횟수를 다 썼습니다",
-      "Rank": "{rank}랭크",
-      "PreparedUsed": "이 랭크에 준비한 것을 이미 썼습니다",
+      "Rank": "{rank}등급",
+      "PreparedUsed": "이 등급에 준비한 것을 이미 썼습니다",
       "NotPrepared": "준비 안 됨",
       "NotPreparedToday": "오늘 준비하지 않은 주문입니다",
-      "RankSlots": "{rank}랭크 ({value}/{max})",
-      "NoSlotsRank": "이 랭크의 슬롯이 없습니다",
+      "RankSlots": "{rank}등급 ({value}/{max})",
+      "NoSlotsRank": "이 등급의 슬롯이 없습니다",
       "NoSlots": "쓸 수 있는 슬롯이 없습니다",
       "CastFocus": "포커스 시전",
       "Cast": "시전",
       "Tip": {
-        "Focus": "포커스 점수 1점을 씁니다",
+        "Focus": "포커스 포인트 1점을 씁니다",
         "FocusCantrip": "포커스 캔트립 — 점수를 쓰지 않습니다",
         "Cantrip": "캔트립 — 아무것도 쓰지 않습니다",
         "Innate": "선천 주문 — 하루 횟수를 씁니다",
-        "Slot": "이 랭크의 주문 슬롯을 씁니다"
+        "Slot": "이 등급의 주문 슬롯을 씁니다"
       },
-      "ChatTip": "슬롯이나 집중 점수를 쓰지 않고 주문 카드만 올립니다",
+      "ChatTip": "슬롯이나 포커스 포인트를 쓰지 않고 주문 카드만 올립니다",
       "ToChat": "채팅으로 보내기",
       "DetailsTip": "이 주문의 창을 열어 전체 설명을 봅니다",
       "Ritual": "의식 주문은 캐릭터 시트의 주문 탭에서 진행하세요"
@@ -840,7 +840,7 @@
       "CantripRank": "캔트립 {rank}",
       "FocusRank": "포커스 {rank}",
       "RitualRank": "의식 {rank}",
-      "SpellRank": "주문 {rank}랭크",
+      "SpellRank": "주문 {rank}등급",
       "Level": "레벨 {level}",
       "Range": "사거리",
       "Targets": "대상",
@@ -883,7 +883,7 @@
         "Strikes": "공격",
         "Skills": "기술 굴림",
         "Actions": "액션 (자주 쓰는 순)",
-        "Hint": "아이템·주문·피트·매크로는 시트나 매크로 목록에서 끌어다 놓습니다.",
+        "Hint": "아이템·주문·재주·매크로는 시트나 매크로 목록에서 끌어다 놓습니다.",
         "Title": "슬롯에 추가 — {name}"
       },
       "Editors": {
@@ -987,7 +987,7 @@
       "Title": "굴림 요청",
       "SecretTag": "비밀",
       "SecretLabel": "비밀",
-      "PickLore": "시트의 지식 선택…",
+      "PickLore": "시트의 로어 선택…",
       "DefaultDc": "기본 DC",
       "RowDcTip": "이 굴림만의 DC (비우면 아래 기본 DC)",
       "BasicSave": "기본 내성",
@@ -997,24 +997,24 @@
       "Tab": {
         "Saves": "내성 굴림",
         "Skills": "기술 · 지각",
-        "Lore": "지식"
+        "Lore": "로어"
       },
       "PickAria": "요청할 굴림",
       "Add": "추가",
-      "LoreName": "지식 이름 직접 입력",
-      "LorePlaceholder": "예: 선원 지식, Sailing Lore",
+      "LoreName": "로어 이름 직접 입력",
+      "LorePlaceholder": "예: 항해 로어, Sailing Lore",
       "LoreHint": "시트에서 선택하거나 이름을 직접 입력하세요.",
       "None": "없음",
       "Level": "레벨",
       "LevelDc": "레벨 DC 넣기",
       "PartyLevel": "파티",
-      "OwnLores": "{name}의 지식",
-      "PartyLores": "파티 지식",
+      "OwnLores": "{name}의 로어",
+      "PartyLores": "파티 로어",
       "Note": "설명 (선택)",
       "MacroName": "매크로 이름 (선택)",
       "SaveMacro": "매크로로 저장",
       "Send": "보내기",
-      "NeedLore": "지식을 선택하거나 이름을 입력하세요.",
+      "NeedLore": "로어를 선택하거나 이름을 입력하세요.",
       "NeedCheck": "굴림을 하나 이상 추가하세요.",
       "Sent": "굴림 요청을 보냈습니다.",
       "To": "대상: {names}",
@@ -1023,7 +1023,7 @@
       "SentTo": "굴림 요청을 보냈습니다: {names}",
       "MacroMade": "매크로 \"{name}\"을 만들었습니다.",
       "MacroMadePlaced": "매크로 \"{name}\"을 만들었습니다 — GM 팔레트에 넣었습니다.",
-      "LoreEaseTip": "지식은 더 쉽게 (GM 코어): 해당하는 지식 −2, 구체적이면 −5, 딱 맞으면 −10"
+      "LoreEaseTip": "로어는 더 쉽게 (GM 코어): 해당하는 로어 −2, 구체적이면 −5, 딱 맞으면 −10"
     },
     "Palette": {
       "CondHelp": "클릭 +1 · 우클릭 −1",
@@ -1122,12 +1122,12 @@
       "Step1": "컨틴전시",
       "Step2": "조건 (트리거)",
       "Step3": "그러면 — 동반 주문",
-      "RankN": "{n}랭크",
+      "RankN": "{n}등급",
       "SpendSlot": "슬롯 소모",
-      "SpendFocus": "집중력 소모",
+      "SpendFocus": "포커스 포인트 소모",
       "Cantrip": "캔트립",
-      "CapHint": "동반 주문은 {cap}랭크 이하, 3행동 이하인 주문입니다.",
-      "NoSlot": "쓸 수 있는 7랭크 이상 슬롯(또는 준비한 컨틴전시)이 없습니다. 슬롯은 직접 처리해 주세요.",
+      "CapHint": "동반 주문은 {cap}등급 이하, 3행동 이하인 주문입니다.",
+      "NoSlot": "쓸 수 있는 7등급 이상 슬롯(또는 준비한 컨틴전시)이 없습니다. 슬롯은 직접 처리해 주세요.",
       "KwIf": "만약",
       "KwOr": "또는",
       "AddOr": "또는 — 조건 추가",
@@ -1137,7 +1137,7 @@
       "CustomPlaceholder": "예: 문이 열리면, 누가 내 이름을 부르면",
       "Untracked": "직접 입력 — 자동으로 감시하지 않음",
       "RuleHint": "목록의 조건은 자동 감지되고, 직접 입력한 조건은 '지금 발동'으로 씁니다.",
-      "NoCompanion": "고를 수 있는 동반 주문이 없습니다 ({cap}랭크 이하 · 3행동 이하 · 오늘 쓸 수 있는 주문).",
+      "NoCompanion": "고를 수 있는 동반 주문이 없습니다 ({cap}등급 이하 · 3행동 이하 · 오늘 쓸 수 있는 주문).",
       "OnSelf": "— 나에게만",
       "Or": " 또는 ",
       "Skip": "오늘은 안 함",
@@ -1147,7 +1147,7 @@
       "NotSpent": "{what}: 쓸 슬롯이 없어 소모하지 못했습니다 — 시트에서 직접 처리하세요.",
       "ItemName": "컨틴전시: {spell}",
       "Trigger": "트리거",
-      "ItemFoot": "컨틴전시 ({rank}랭크) · 다음 일일 준비까지 · 다시 걸면 이전 것은 사라집니다",
+      "ItemFoot": "컨틴전시 ({rank}등급) · 다음 일일 준비까지 · 다시 걸면 이전 것은 사라집니다",
       "Ready": "{name}의 컨틴전시 준비 완료",
       "FireNow": "지금 발동",
       "Done": "{name}의 컨틴전시를 걸었습니다.",
@@ -1161,7 +1161,7 @@
         "hp-low": "내 HP가 일정 % 이하가 될 때",
         "condition": "내가 상태이상에 걸릴 때",
         "save": "내가 내성 굴림을 할 때",
-        "crit-fail": "나를 노린 공격이 치명적 실패할 때",
+        "crit-fail": "나를 노린 공격이 대실패할 때",
         "ally-damaged": "근처 아군이 피해를 받을 때",
         "custom": "직접 입력"
       },
@@ -1174,7 +1174,7 @@
         "hp-low": "내 HP가 {pct}% 이하로 떨어질 때",
         "condition": "내가 {condition} 상태가 될 때",
         "save": "내가 내성 굴림을 할 때",
-        "crit-fail": "나를 노린 공격이 치명적 실패할 때",
+        "crit-fail": "나를 노린 공격이 대실패할 때",
         "ally-damaged": "내 {range}피트 안의 아군이 피해를 받을 때"
       }
     },
@@ -1346,7 +1346,7 @@
         "Empty": "(내용 없음)",
         "None": "주고받은 귓속말이 없습니다.",
         "Placeholder": "{name}에게 귓속말... (Enter로 전송)",
-        "PickHint": "탭에서 상대를 고르면 바로 귓속말을 보낼 수 있습니다."
+        "PickHint": "탭에서 상대를 고르면 바로 귓속말을 보낼 수 있습니다. Ctrl+클릭으로 여러 명을 함께 고릅니다."
       },
       "Notes": {
         "Title": "노트 (공유)",
@@ -1722,7 +1722,7 @@
       "EndCard": "엄폐 해제",
       "EndsRounds": "{n}라운드 뒤, 내 턴이 시작될 때 끝납니다.",
       "EndsMove": "자리를 옮기면 끝납니다.",
-      "EndsAttack": "공격 특성이 있는 행동(타격·주문 공격·붙잡기·넘어뜨리기 등)을 하면 끝납니다.",
+      "EndsAttack": "공격 특성이 있는 행동(공격·주문 공격·붙잡기·넘어뜨리기 등)을 하면 끝납니다.",
       "EndsManual": "직접 끝내려면 엄폐 메뉴의 '엄폐 해제'.",
       "EndedMove": "{name}: 자리를 옮겨서 엄폐가 끝났습니다.",
       "EndedAttack": "{name}: 공격 행동을 해서 엄폐가 끝났습니다.",

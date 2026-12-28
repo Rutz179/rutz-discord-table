@@ -305,7 +305,12 @@ class PkhWhisperPanel extends PkhPanel {
       icon: "fa-solid fa-user-secret"
     });
     this.activeTarget = "all";
+    this.extra = new Set();
     this.showOffline = false;
+  }
+
+  targets() {
+    return this.activeTarget === "all" ? [] : [this.activeTarget, ...this.extra];
   }
 
   /** Users this client may start a whisper thread with, in tab order. */
@@ -316,7 +321,7 @@ class PkhWhisperPanel extends PkhPanel {
     // An open thread stays listed even if that player drops out.
     if (game.user.isGM) {
       return others
-        .filter(user => user.active || this.showOffline || user.id === this.activeTarget)
+        .filter(user => user.active || this.showOffline || user.id === this.activeTarget || this.extra.has(user.id))
         .sort((a, b) => Number(b.isGM) - Number(a.isGM) || Number(b.active) - Number(a.active));
     }
 
@@ -327,7 +332,7 @@ class PkhWhisperPanel extends PkhPanel {
   }
 
   /** Whispers visible to this client, optionally narrowed to one partner. */
-  _messages(partnerId = null) {
+  _messages(partnerIds = null) {
     const allowPlayerToPlayer =
       game.user.isGM || setting("whisperPolicy", "gm") !== "gm";
 
@@ -344,8 +349,8 @@ class PkhWhisperPanel extends PkhPanel {
           if (!hasGm) return false;
         }
 
-        if (!partnerId) return true;
-        return involved.has(partnerId) && involved.has(game.user.id);
+        if (!partnerIds?.length) return true;
+        return involved.has(game.user.id) && partnerIds.some(id => involved.has(id));
       })
       .slice(-80);
   }
@@ -371,7 +376,7 @@ class PkhWhisperPanel extends PkhPanel {
                data-action="tab" data-target="all">${escapeHtml(t("Panels.Whisper.All"))}</button>`,
       ...partners.map(user => `
         <button type="button"
-                class="wtab ${this.activeTarget === user.id ? "active" : ""} ${user.active ? "" : "offline"}"
+                class="wtab ${this.activeTarget === user.id || this.extra.has(user.id) ? "active" : ""} ${user.active ? "" : "offline"}"
                 data-action="tab" data-target="${user.id}"
                 title="${escapeHtml(user.name)}">
           <span class="dot" style="background:${user.color?.css ?? user.color ?? "#888"}"></span>
@@ -380,8 +385,7 @@ class PkhWhisperPanel extends PkhPanel {
       `)
     ].join("");
 
-    const partnerId = this.activeTarget === "all" ? null : this.activeTarget;
-    const messages = this._messages(partnerId);
+    const messages = this._messages(this.targets());
 
     const rows = messages.length
       ? messages.map(message => {
@@ -415,7 +419,7 @@ class PkhWhisperPanel extends PkhPanel {
       : `<p class="hint">${escapeHtml(t("Panels.Whisper.None"))}</p>`;
 
     const canSend = this.activeTarget !== "all";
-    const targetName = canSend ? game.users.get(this.activeTarget)?.name ?? "" : "";
+    const targetName = this.targets().map(id => game.users.get(id)?.name).filter(Boolean).join(", ");
 
     const compose = canSend
       ? `<div class="whisper-compose">
@@ -446,14 +450,14 @@ class PkhWhisperPanel extends PkhPanel {
       await ChatMessage.implementation.create({
         content,
         // Authors always see their own whispers; listing yourself only repeated your name.
-        whisper: [this.activeTarget]
+        whisper: this.targets()
       });
 
       input.value = "";
     });
   }
 
-  async _onAction(action, button) {
+  async _onAction(action, button, event) {
     if (action === "refresh") return this.refresh();
     if (action === "offline") {
       this.showOffline = !this.showOffline;
@@ -461,7 +465,17 @@ class PkhWhisperPanel extends PkhPanel {
     }
 
     if (action === "tab") {
-      this.activeTarget = button.dataset.target;
+      const id = button.dataset.target;
+      const multi = (event?.ctrlKey || event?.metaKey || event?.shiftKey) && id !== "all" && this.activeTarget !== "all";
+      if (!multi) {
+        this.activeTarget = id;
+        this.extra.clear();
+      } else if (id !== this.activeTarget) {
+        if (!this.extra.delete(id)) this.extra.add(id);
+      } else if (this.extra.size) {
+        this.activeTarget = [...this.extra][0];
+        this.extra.delete(this.activeTarget);
+      }
       this.refresh();
       this.element?.querySelector(".whisper-input")?.focus();
     }

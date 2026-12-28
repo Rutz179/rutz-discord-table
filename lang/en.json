@@ -1346,7 +1346,7 @@
         "Empty": "(no text)",
         "None": "No whispers yet.",
         "Placeholder": "Whisper to {name}… (Enter to send)",
-        "PickHint": "Pick someone's tab to whisper them right away."
+        "PickHint": "Pick someone's tab to whisper them right away. Ctrl+click to pick several."
       },
       "Notes": {
         "Title": "Notes (shared)",
